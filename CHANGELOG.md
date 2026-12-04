@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.5.1](https://github.com/k1LoW/tailor-client-go/compare/v0.5.0...v0.5.1) - 2026-12-04
+
+### Dependency Updates ⬆️
+- chore(deps): bump the tailor-inc/tailor buf modules by @k1LoW in https://github.com/k1LoW/tailor-client-go/pull/31
+
 ## [v0.5.0](https://github.com/k1LoW/tailor-client-go/compare/v0.4.1...v0.5.0) - 2026-11-26
 
 ### Other Changes
